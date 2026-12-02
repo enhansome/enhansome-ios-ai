@@ -21,7 +21,7 @@
                 "open_issues": 9,
                 "owner": "twostraws",
                 "repo": "SwiftUI-Agent-Skill",
-                "stars": 6647,
+                "stars": 6648,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -42,7 +42,7 @@
                 "open_issues": 11,
                 "owner": "Dimillian",
                 "repo": "Skills",
-                "stars": 4046,
+                "stars": 4049,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -63,7 +63,7 @@
                 "open_issues": 11,
                 "owner": "Dimillian",
                 "repo": "Skills",
-                "stars": 4046,
+                "stars": 4049,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -84,7 +84,7 @@
                 "open_issues": 11,
                 "owner": "Dimillian",
                 "repo": "Skills",
-                "stars": 4046,
+                "stars": 4049,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -105,7 +105,7 @@
                 "open_issues": 11,
                 "owner": "Dimillian",
                 "repo": "Skills",
-                "stars": 4046,
+                "stars": 4049,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -126,7 +126,7 @@
                 "open_issues": 6,
                 "owner": "AvdLee",
                 "repo": "SwiftUI-Agent-Skill",
-                "stars": 3949,
+                "stars": 3950,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -154,7 +154,7 @@
                 "open_issues": 11,
                 "owner": "Dimillian",
                 "repo": "Skills",
-                "stars": 4046,
+                "stars": 4049,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -243,7 +243,7 @@
                 "open_issues": 2,
                 "owner": "dpearson2699",
                 "repo": "swift-ios-skills",
-                "stars": 1333,
+                "stars": 1338,
                 "topics": [
                   "accessibility",
                   "agent-skills",
@@ -351,7 +351,7 @@
                 "open_issues": 11,
                 "owner": "Dimillian",
                 "repo": "Skills",
-                "stars": 4046,
+                "stars": 4049,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -379,7 +379,7 @@
                 "open_issues": 2,
                 "owner": "dpearson2699",
                 "repo": "swift-ios-skills",
-                "stars": 1333,
+                "stars": 1338,
                 "topics": [
                   "accessibility",
                   "agent-skills",
@@ -477,7 +477,7 @@
                 "open_issues": 2,
                 "owner": "dpearson2699",
                 "repo": "swift-ios-skills",
-                "stars": 1333,
+                "stars": 1338,
                 "topics": [
                   "accessibility",
                   "agent-skills",
@@ -519,7 +519,7 @@
                 "open_issues": 2,
                 "owner": "dpearson2699",
                 "repo": "swift-ios-skills",
-                "stars": 1333,
+                "stars": 1338,
                 "topics": [
                   "accessibility",
                   "agent-skills",
@@ -561,7 +561,7 @@
                 "open_issues": 2,
                 "owner": "dpearson2699",
                 "repo": "swift-ios-skills",
-                "stars": 1333,
+                "stars": 1338,
                 "topics": [
                   "accessibility",
                   "agent-skills",
@@ -610,7 +610,7 @@
                 "open_issues": 11,
                 "owner": "Dimillian",
                 "repo": "Skills",
-                "stars": 4046,
+                "stars": 4049,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -631,7 +631,7 @@
                 "open_issues": 11,
                 "owner": "Dimillian",
                 "repo": "Skills",
-                "stars": 4046,
+                "stars": 4049,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -652,7 +652,7 @@
                 "open_issues": 11,
                 "owner": "Dimillian",
                 "repo": "Skills",
-                "stars": 4046,
+                "stars": 4049,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:36:03.411Z"
@@ -680,7 +680,7 @@
                 "open_issues": 2,
                 "owner": "dpearson2699",
                 "repo": "swift-ios-skills",
-                "stars": 1333,
+                "stars": 1338,
                 "topics": [
                   "accessibility",
                   "agent-skills",
@@ -820,11 +820,11 @@
             "id": 1000362065,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T01:43:40Z",
-            "open_issues": 124,
+            "last_commit": "2026-12-02T04:47:16Z",
+            "open_issues": 112,
             "owner": "github",
             "repo": "awesome-copilot",
-            "stars": 41714,
+            "stars": 41766,
             "topics": [
               "agent-skills",
               "agents",
@@ -850,11 +850,11 @@
             "id": 945551361,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T03:38:16Z",
-            "open_issues": 22,
+            "last_commit": "2026-12-01T05:13:22Z",
+            "open_issues": 23,
             "owner": "getsentry",
             "repo": "MobileBuildMCP",
-            "stars": 6617,
+            "stars": 6619,
             "topics": [
               "mcp",
               "mcp-server",
@@ -879,11 +879,11 @@
             "id": 927967893,
             "language": "Swift",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T20:36:51Z",
-            "open_issues": 104,
+            "last_commit": "2026-12-01T09:12:27Z",
+            "open_issues": 100,
             "owner": "modelcontextprotocol",
             "repo": "swift-sdk",
-            "stars": 1592,
+            "stars": 1591,
             "topics": [
               "mcp",
               "swift"
@@ -988,7 +988,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:49:48.723Z",
+    "last_updated": "2026-12-02T12:33:53.487Z",
     "original_repository_info": {
       "archived": false,
       "description": "AI agent skills, agent teams, MCP servers, and tools that make AI coding assistants better at Swift and iOS development.",
@@ -1000,7 +1000,7 @@
       "open_issues": 9,
       "owner": "Techopolis",
       "repo": "awesome-ios-ai",
-      "stars": 109,
+      "stars": 110,
       "topics": [
         "agent-skills",
         "ai",
